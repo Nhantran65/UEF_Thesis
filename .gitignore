@@ -1,0 +1,46 @@
+# Large dataset files
+fra.txt
+_about.txt
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.ckpt
+best_translation_transformer.*
+
+# Analysis and report files
+error_analysis_report.csv
+*.csv
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
